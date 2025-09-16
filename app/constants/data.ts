@@ -264,12 +264,6 @@ export const values = [
 ];
 
 export const aboutSlider = [
-{
-    iconSrc: SnowballIcon,
-    title: "Industry-Focused Fit",
-    description:
-      "We deliver tailored solutions built to fit your unique vertical, your team’s structure, and your organizational goals—ensuring that every strategy we design is practical, scalable, and aligned with how you operate, so you can achieve meaningful and lasting results.",
-  },
   {
     iconSrc: SnowballIcon,
     title: "Industry-Focused Fit",
@@ -323,7 +317,13 @@ export const aboutSlider = [
     title: "Industry-Focused Fit",
     description:
       "We deliver tailored solutions built to fit your unique vertical, your team’s structure, and your organizational goals—ensuring that every strategy we design is practical, scalable, and aligned with how you operate, so you can achieve meaningful and lasting results.",
-  }
+  },
+  {
+    iconSrc: SnowballIcon,
+    title: "Industry-Focused Fit",
+    description:
+      "We deliver tailored solutions built to fit your unique vertical, your team’s structure, and your organizational goals—ensuring that every strategy we design is practical, scalable, and aligned with how you operate, so you can achieve meaningful and lasting results.",
+  }];
 
 export const privacyData = [
   {
@@ -361,6 +361,4 @@ export const privacyData = [
   {
     title: "Updates",
     text: "We may occasionally update this Privacy Policy to reflect legal or service changes. The most recent version will always be available on this page, along with its last updated date.",
-  },
-
-];
+  }];
